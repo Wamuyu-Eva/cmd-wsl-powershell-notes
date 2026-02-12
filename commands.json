@@ -1,0 +1,40 @@
+{
+  "commands": [
+    {
+      "action": "List Files",
+      "cmd": "dir",
+      "bash": "ls",
+      "powershell": "ls"
+    },
+    {
+      "action": "Change Directory",
+      "cmd": "cd",
+      "bash": "cd",
+      "powershell": "cd"
+    },
+    {
+      "action": "Current Path",
+      "cmd": "cd",
+      "bash": "pwd",
+      "powershell": "pwd"
+    },
+    {
+      "action": "Create Folder",
+      "cmd": "mkdir",
+      "bash": "mkdir",
+      "powershell": "mkdir"
+    },
+    {
+      "action": "Clear Screen",
+      "cmd": "cls",
+      "bash": "clear",
+      "powershell": "clear"
+    },
+    {
+        "action": "View file contents",
+        "cmd": "type file.txt",
+        "bash": "cat file.txt",
+        "powershell": "Get-Content file.txt (cat works too)"
+    }
+  ]
+}
